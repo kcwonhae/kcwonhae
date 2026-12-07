@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=210&text=CHAEWON%20KIM&fontSize=48&fontColor=FFFFFF&fontAlignY=39&desc=Artificial%20Intelligence%20%26%20Electronic%20Systems&descSize=15&descAlignY=64" width="100%" alt="Chaewon Kim"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=210&text=CHAEWON%20KIM&fontSize=48&fontColor=FFFFFF" width="100%" alt="Chaewon Kim"/>
 
 <br>
 
