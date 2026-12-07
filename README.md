@@ -19,9 +19,9 @@ Sookmyung Women's University, Seoul, Korea
 
 I am an undergraduate student majoring in Artificial Intelligence Engineering and double majoring in Intelligent Electronic Systems at Sookmyung Women's University.
 
-My interests lie in computer vision, machine learning, and embedded systems. I particularly enjoy working with real-world data and integrating AI models into practical applications.
+My interests lie in computer vision, machine learning, and embedded systems. I enjoy working with real-world data and integrating AI models into practical applications.
 
-I am currently conducting undergraduate research at ABEL, working on ultrasonic signal analysis and machine learning-based material characterization.
+I am currently conducting undergraduate research at ABEL, focusing on ultrasonic signal analysis and machine learning-based material characterization.
 
 <br>
 
@@ -114,7 +114,6 @@ My research focuses on analyzing ultrasonic reflection signals to investigate th
 | **AI Door** | Vision Developer | Nov 2026 – Present |
 | **SCENE:SEOUL** | Team Lead | Sep 2026 – Dec 2026 |
 | **JIKIMI** | Team Lead | 2026 |
-| **ZETA: DIRECTOR'S CUT** | Developer | Dec 2026 |
 | **Autonomous Robot** | Developer | Mar 2024 – Nov 2024 |
 | **Business Model Development** | Team Lead | Summer 2024 |
 | **Pedestrian Detection** | Developer | May 2023 – Nov 2023 |
@@ -142,7 +141,7 @@ An intelligent automatic door system that uses pedestrian tracking and movement 
 
 | Scenario | Result |
 | :--- | :--- |
-| Frontal Approach | 10 / 10 successful detections |
+| Frontal Approach | 10 / 10 successful activations |
 | Lateral Movement | 1 false activation in 27 cases |
 
 `YOLO11n` `ByteTrack` `OpenCV` `Python` `Raspberry Pi`
@@ -198,29 +197,7 @@ A behavior-based security system designed to detect potentially malicious action
 
 <br>
 
-### 04. ZETA: DIRECTOR'S CUT
-
-![Role](https://img.shields.io/badge/Role-Developer-111111?style=flat-square)
-
-**Dec 2026**
-
-A Chrome extension designed to support the story creation and revision process within ZETA.
-
-The project was developed as a technical assignment, with an emphasis on improving the existing user experience.
-
-- Analyzed the existing service and identified opportunities to improve the authoring workflow.
-- Designed a side-panel interface for story planning, testing, and revision.
-- Implemented episode management, selective application of AI-generated content, and version history.
-- Developed validation and testing features for narrative consistency.
-- Documented the design decisions, implementation process, and test cases.
-
-[View Repository](https://github.com/kcwonhae/zeta-directors-cut)
-
-`JavaScript` `Chrome Extension` `Manifest V3` `HTML` `CSS`
-
-<br>
-
-### 05. Autonomous Robot
+### 04. Autonomous Robot
 
 ![Role](https://img.shields.io/badge/Role-Developer-111111?style=flat-square)
 
@@ -237,7 +214,7 @@ An autonomous robot project integrating computer vision and embedded computing.
 
 <br>
 
-### 06. Business Model Development
+### 05. Business Model Development
 
 ![Role](https://img.shields.io/badge/Role-Team%20Lead-111111?style=flat-square)
 
@@ -247,7 +224,7 @@ An autonomous robot project integrating computer vision and embedded computing.
 
 Participated in a business model development program based on the autonomous robot project.
 
-While my role in the original engineering project was developer, I took on the team lead role during the business model development program.
+While I contributed as a developer to the original engineering project, I led the team during the business model development program.
 
 - Led the team during the business model development process.
 - Reviewed potential users and practical applications of the technology.
@@ -258,7 +235,7 @@ While my role in the original engineering project was developer, I took on the t
 
 <br>
 
-### 07. Pedestrian Detection
+### 06. Pedestrian Detection
 
 ![Role](https://img.shields.io/badge/Role-Developer-111111?style=flat-square)
 
@@ -269,13 +246,13 @@ A Raspberry Pi-based pedestrian detection system designed to control lighting ac
 - Implemented pedestrian detection and tracking.
 - Connected detection results to lighting control.
 - Integrated software with embedded hardware.
-- Presented the project at the university's Electronics Engineering Symposium in late 2023.
+- Exhibited the project at the university's Electronics Engineering Symposium in late 2023.
 
 `Raspberry Pi` `Computer Vision` `Embedded Systems`
 
 <br>
 
-### 08. Arduino Buzzer Wire Game
+### 07. Arduino Buzzer Wire Game
 
 ![Role](https://img.shields.io/badge/Role-Developer-111111?style=flat-square)
 
@@ -285,7 +262,7 @@ A simple interactive wire-loop game built using Arduino and a buzzer.
 
 - Implemented contact detection using a wire-loop circuit.
 - Connected the detection circuit to an audible buzzer.
-- Presented the project alongside the pedestrian detection system at the university's Electronics Engineering Symposium in late 2023.
+- Exhibited the project alongside the pedestrian detection system at the university's Electronics Engineering Symposium in late 2023.
 
 `Arduino` `Circuit Design` `Embedded Systems`
 
@@ -305,7 +282,7 @@ A simple interactive wire-loop game built using Arduino and a buzzer.
 
 | Year | Experience |
 | :---: | :--- |
-| **2026** | ABEL Undergraduate Research, AI Door, JIKIMI, SCENE:SEOUL, ZETA: DIRECTOR'S CUT |
+| **2026** | ABEL Undergraduate Research, AI Door, JIKIMI, SCENE:SEOUL |
 | **2024** | Autonomous Robot, KingoSpring Business Model Development, Engineering Competitions |
 | **2023** | Pedestrian Detection, Arduino Buzzer Wire Game, Electronics Engineering Symposium |
 
