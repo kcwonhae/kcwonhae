@@ -1,307 +1,237 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=210&text=CHAEWON%20KIM&fontSize=48&fontColor=FFFFFF" width="100%" alt="Chaewon Kim"/>
-
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=180&text=CHAEWON%20KIM&fontSize=48&fontColor=FFFFFF&fontAlignY=39&desc=Artificial%20Intelligence%20%26%20Electronic%20Systems&descSize=15&descAlignY=68" width="100%" alt="Chaewon Kim"/>
 
 **Computer Vision · Machine Learning · Embedded AI**
 
-Sookmyung Women's University, Seoul, Korea
+Sookmyung Women's University, Seoul, Republic of Korea
 
 [![GitHub](https://img.shields.io/badge/GitHub-kcwonhae-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/kcwonhae)
-![Researcher](https://img.shields.io/badge/Undergraduate-Researcher-444444?style=flat-square)
+![Researcher](https://img.shields.io/badge/Undergraduate_Researcher-444444?style=flat-square)
 
 </div>
-
-<br>
 
 ## About Me
 
 I am an undergraduate student majoring in Artificial Intelligence Engineering and double majoring in Intelligent Electronic Systems at Sookmyung Women's University.
 
-My interests lie in computer vision, machine learning, and embedded systems. I enjoy working with real-world data and integrating AI models into practical applications.
+As an undergraduate researcher at ABEL, I work on ultrasonic signal processing and machine learning-based material characterization. I enjoy investigating why models fail, improving their performance through experimentation, and integrating AI into practical systems.
 
-I am currently conducting undergraduate research at ABEL, focusing on ultrasonic signal analysis and machine learning-based material characterization.
-
-<br>
-
-## Education & Research
+## Education & Experience
 
 | Institution | Program / Position | Period |
 | :--- | :--- | :--- |
-| Sookmyung Women's University | B.S. in Artificial Intelligence Engineering | Present |
+| Sookmyung Women's University | Artificial Intelligence Engineering | Expected Feb 2028 |
 | Sookmyung Women's University | Double Major in Intelligent Electronic Systems | Present |
-| ABEL, Sookmyung Women's University | Undergraduate Researcher | Mar 2026 – Present |
+| ABEL Lab | Undergraduate Researcher | Mar 2026 – Present |
 
-**Research Advisor:** Prof. Seunghyun Song (송승현)
-
-<br>
-
-## Research Interests
-
-- Computer Vision & Object Tracking
-- Machine Learning & Signal Processing
-- Embedded AI & Intelligent Systems
-- AI Model Evaluation & Optimization
-- AI Agent Security
-
-<br>
+**Research Interests:** Computer Vision, Object Tracking, Signal Processing, Embedded AI, AI Agent Security
 
 ## Technical Skills
 
-### Languages
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,html,css&theme=dark" alt="Programming Languages"/>
+![Python](https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-333333?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-333333?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat-square&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-333333?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-333333?style=flat-square&logo=css3&logoColor=white)
 
-### Machine Learning & Computer Vision
+**Machine Learning & Computer Vision**
 
-<img src="https://skillicons.dev/icons?i=opencv,sklearn&theme=dark" alt="Machine Learning Tools"/>
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-333333?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-333333?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-333333?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-333333?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-333333?style=flat-square&logo=scipy&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-333333?style=flat-square)
+![ByteTrack](https://img.shields.io/badge/ByteTrack-333333?style=flat-square)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-333333?style=flat-square)
 
-![YOLO](https://img.shields.io/badge/YOLO-111111?style=flat-square)
-![ByteTrack](https://img.shields.io/badge/ByteTrack-111111?style=flat-square)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-111111?style=flat-square)
-![CNN](https://img.shields.io/badge/CNN-111111?style=flat-square)
-![Random Forest](https://img.shields.io/badge/Random%20Forest-111111?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=white)
+**Embedded Systems & Development**
 
-### Embedded Systems
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-333333?style=flat-square&logo=raspberrypi&logoColor=white)
+![Jetson Nano](https://img.shields.io/badge/Jetson_Nano-333333?style=flat-square&logo=nvidia&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-333333?style=flat-square)
+![NCNN](https://img.shields.io/badge/NCNN-333333?style=flat-square)
+![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-333333?style=flat-square&logo=git&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=raspberrypi,arduino&theme=dark" alt="Embedded Systems"/>
-
-![Jetson Nano](https://img.shields.io/badge/NVIDIA%20Jetson%20Nano-111111?style=flat-square&logo=nvidia&logoColor=76B900)
-
-### Development & Tools
-
-<img src="https://skillicons.dev/icons?i=flask,git,github,vscode&theme=dark" alt="Development Tools"/>
-
-<br>
+---
 
 ## Research Experience
 
-### Ultrasound-based Hydrogel Analysis
+### 01. Machine Learning-Based Ultrasonic Hydrogel Classification
 
-**Undergraduate Researcher · ABEL**
+**Undergraduate Researcher · ABEL Lab**  
+Apr 2026 – Aug 2026
 
-`Mar 2026 – Present`
+Machine learning-based classification of hydrogel HA concentrations using ultrasonic reflection signals.
 
-Sookmyung Women's University  
-Advisor: Prof. Seunghyun Song (송승현)
+- Collected and processed 3,000 ultrasonic CSV files across four HA concentration classes (0%, 1%, 2%, and 3%).
+- Investigated the limitations of full-waveform CNN classification and redesigned model inputs around the first reflected signal.
+- Improved CNN accuracy from 27.5% to 87.5% in a 200-sample experiment through signal-focused preprocessing.
+- Extracted 33 time-domain, frequency-domain, and envelope-based features using FFT, RMS, and Hilbert Transform.
+- Selected Random Forest based on classification performance and feature interpretability.
+- Developed a web-based inference tool that automates CSV preprocessing, feature extraction, and concentration prediction.
 
-My research focuses on analyzing ultrasonic reflection signals to investigate the physical and chemical properties of hydrogels using machine learning.
+| Dataset | Features | Test Accuracy | Macro F1 |
+| :---: | :---: | :---: | :---: |
+| 3,000 | 33 | **94.83%** | **0.9483** |
 
-- Collected and preprocessed ultrasonic reflection signals under different experimental conditions.
-- Extracted signal features for machine learning-based classification.
-- Compared CNN and Random Forest models and investigated their performance differences.
-- Improved classification performance through feature engineering and model selection.
-- Investigated the relationship between hydrogel composition, cross-link density, and ultrasonic responses.
-- Conducted additional experiments involving swelling behavior, laser cutting, and frequency-dependent signal analysis.
+`Python` `Scikit-learn` `SciPy` `Signal Processing` `CNN` `Random Forest`
 
-#### Experimental Results
+[View Repository](https://github.com/kcwonhae/ha-concentration-classifier)
 
-| Model | Test Accuracy | Macro F1-score |
-| :--- | :---: | :---: |
-| Random Forest | 94.83% | 0.9483 |
+### 02. ML-Assisted Analysis of Responsive Hydrogels
 
-`Python` `Signal Processing` `Machine Learning` `Experimental Research`
+**Undergraduate Researcher · ABEL Lab**  
+ICFPE 2026 · International Conference Poster Co-author
 
-<br>
+Extended ultrasonic signal classification to pH-responsive hydrogels for wearable biochemical sensing.
+
+- Applied signal preprocessing and 33-feature extraction to ultrasonic reflection data.
+- Developed and evaluated a Random Forest-based pH classification model.
+- Achieved 100% accuracy on a separate test set of 61 samples, with further independent validation needed.
+- Contributed to experimental analysis, model development, and an international conference poster.
+
+**Ongoing Research:** Hydrogel cross-link density, swelling behavior, laser-based sample preparation, and frequency-dependent ultrasonic response.
+
+`Machine Learning` `Ultrasonic Signal Processing` `Experimental Research`
+
+---
 
 ## Selected Projects
 
-| Project | Role | Period |
-| :--- | :--- | :--- |
-| **AI Door** | Vision Developer | Nov 2026 – Present |
-| **SCENE:SEOUL** | Team Lead | Sep 2026 – Dec 2026 |
-| **JIKIMI** | Team Lead | 2026 |
-| **Autonomous Robot** | Developer | Mar 2024 – Nov 2024 |
-| **Business Model Development** | Team Lead | Summer 2024 |
-| **Pedestrian Detection** | Developer | May 2023 – Nov 2023 |
-| **Arduino Buzzer Wire Game** | Developer | 2023 |
+### 01. AI Door — On-Device Intelligent Door System
 
-<br>
+**Vision Developer · Team Project**  
+Nov 2026 – Present
 
-### 01. AI Door
+An intelligent automatic door that distinguishes pedestrians intending to enter from those simply passing by.
 
-![Status](https://img.shields.io/badge/Status-Ongoing-356859?style=flat-square)
-![Role](https://img.shields.io/badge/Role-Vision%20Developer-111111?style=flat-square)
-
-**Nov 2026 – Present**
-
-An intelligent automatic door system that uses pedestrian tracking and movement patterns to determine whether a person intends to enter.
-
+- Initiated the project by recruiting team members and took responsibility for computer vision development.
 - Implemented pedestrian detection and ID tracking using YOLO11n and ByteTrack.
-- Collected pedestrian trajectory data for different movement scenarios.
-- Developed rule-based intent classification using recent trajectory information.
-- Worked on custom object detection for strollers and boxes.
-- Integrated vision-based decisions with automatic door control logic.
-- Evaluated false activations during lateral movement and approach-and-leave scenarios.
+- Designed entry-intention logic based on pedestrian coordinates and movement trajectories.
+- Trained custom object detection models and investigated false detections involving strollers, wheelchairs, and carried objects.
+- Contributed to team-level inference optimization using NCNN and reduced input resolution on Raspberry Pi 4.
+- Coordinated data interfaces between vision, system integration, and hardware components.
 
-#### Initial Evaluation
-
-| Scenario | Result |
+| Evaluation | Result |
 | :--- | :--- |
-| Frontal Approach | 10 / 10 successful activations |
+| Initial Inference Speed | Below 3 FPS |
+| Optimized Inference Speed | **6.5–7 FPS** |
+| Frontal Approach | **10/10** successful activations |
 | Lateral Movement | 1 false activation in 27 cases |
 
-`YOLO11n` `ByteTrack` `OpenCV` `Python` `Raspberry Pi`
+Results are based on initial scenario testing.
 
-<br>
+`YOLO11n` `ByteTrack` `OpenCV` `NCNN` `Raspberry Pi 4` `ESP32`
 
-### 02. SCENE:SEOUL
+[View Repository](https://github.com/handsfree-door/ai-door)
 
-![Status](https://img.shields.io/badge/Status-Completed-444444?style=flat-square)
-![Role](https://img.shields.io/badge/Role-Team%20Lead-111111?style=flat-square)
+### 02. JIKIME — AI Agent Behavior-Based Security
 
-**Sep 2026 – Dec 2026**
+**Team Lead · Machine Learning Developer**  
+2026
 
-A web platform for discovering exhibitions, performances, pop-up stores, and cultural events in Seoul.
+A machine learning-based security system for identifying potentially malicious AI agent behavior.
 
-I led a four-member team throughout the semester, coordinating the overall service structure, development process, and final integration.
-
-- Led project planning, task allocation, and development coordination.
-- Developed the home, recommendation, map, and personal calendar features.
-- Implemented scroll-driven video transitions and interactive interfaces.
-- Designed shared data structures and coding conventions.
-- Integrated external APIs, event data, and user interaction features.
-- Managed GitHub collaboration and integrated individual contributions into the final service.
-
-[View Repository](https://github.com/kcwonhae/SCENE_SEOUL_PROJECT_final)
-
-`JavaScript` `HTML` `CSS` `JSON` `REST API` `GitHub`
-
-<br>
-
-### 03. JIKIMI
-
-![Role](https://img.shields.io/badge/Role-Team%20Lead-111111?style=flat-square)
-
-**2026**
-
-A behavior-based security system designed to detect potentially malicious actions performed by AI agents.
-
-- Designed behavioral scenarios and extracted risk-related features.
-- Constructed a dataset of 1,000 simulated normal and malicious scenarios.
-- Developed a Random Forest-based risk classification model.
-- Implemented a Flask-based risk engine and monitoring dashboard.
-- Evaluated the model using 200 additional unseen scenarios.
-- Analyzed false positives and identified limitations of the detection approach.
-
-#### Model Performance
+- Designed normal and malicious behavior scenarios and constructed a dataset of 1,000 simulated samples.
+- Developed a Random Forest-based behavior classifier and evaluated it on 200 additional samples.
+- Contributed to Flask-based risk assessment and monitoring functionality.
+- Analyzed 26 false positives among 100 normal scenarios, identifying the need to improve detection precision.
 
 | Accuracy | Precision | Recall | F1-score |
 | :---: | :---: | :---: | :---: |
-| 87.0% | 79.37% | 100% | 88.5% |
+| **87.0%** | 79.37% | 100% | 88.5% |
 
-`Python` `Random Forest` `Flask` `AI Security` `Chrome Extension`
+`Python` `Random Forest` `Flask` `AI Agent Security`
 
-<br>
+[View Repository](https://github.com/kcwonhae/JIKIME)
 
-### 04. Autonomous Robot
+### 03. SCENE:SEOUL — Cultural Event Discovery Platform
 
-![Role](https://img.shields.io/badge/Role-Developer-111111?style=flat-square)
+**Team Lead · Four-Member Team**  
+Sep 2026 – Dec 2026
 
-**Mar 2024 – Nov 2024**
+A web platform for discovering exhibitions, performances, pop-up stores, and cultural events in Seoul.
 
-An autonomous robot project integrating computer vision and embedded computing.
+- Led service planning, frontend development, and final code integration.
+- Developed main-page interfaces, pop-up event features, and recommendation functionality.
+- Integrated external APIs and contributed to map and calendar features.
+- Defined shared data structures and coordinated development across four team members.
 
-- Worked with NVIDIA Jetson Nano for on-device object detection.
-- Participated in the development of autonomous navigation features.
-- Integrated vision-based information with robot control.
-- Tested the system and investigated issues during hardware and software integration.
+`JavaScript` `HTML` `CSS` `JSON` `REST API`
 
-`Jetson Nano` `Computer Vision` `Embedded Systems` `Robotics`
+[View Repository](https://github.com/kcwonhae/SCENE_SEOUL_PROJECT_final)
 
-<br>
+### 04. CLEAR BOT — Autonomous Cigarette Butt Detection Robot
 
-### 05. Business Model Development
+**Developer · Team Project**  
+Mar 2024 – Nov 2024
 
-![Role](https://img.shields.io/badge/Role-Team%20Lead-111111?style=flat-square)
+An autonomous robot combining embedded computer vision and navigation for urban waste detection.
 
-**Summer 2024**
+- Participated in YOLO-based cigarette butt detection using NVIDIA Jetson Nano.
+- Contributed to hardware selection, system design, and hardware-software integration.
+- Participated in system testing and prototype demonstrations.
+- Led the subsequent business model development process through the KingoSpring program.
 
-**KingoSpring — Business Model Development**
+**Awards:** Outstanding Project Award, Startup Club Competition Encouragement Award
 
-Participated in a business model development program based on the autonomous robot project.
+`Jetson Nano` `YOLO` `LiDAR` `SLAM` `Robotics`
 
-While I contributed as a developer to the original engineering project, I led the team during the business model development program.
+### 05. SMART POLE — Pedestrian Detection & Intelligent Lighting
 
-- Led the team during the business model development process.
-- Reviewed potential users and practical applications of the technology.
-- Refined the product concept and business model.
-- Explored how the engineering project could be developed into a viable product.
+**Developer · Team Project**  
+2023 – 2024
 
-`Business Model` `Product Planning` `Team Leadership`
+An embedded vision system that adjusts lighting based on pedestrian position.
 
-<br>
+- Implemented pedestrian recognition using OpenCV and MediaPipe.
+- Extracted pedestrian coordinates and connected vision outputs to servo motor control.
+- Integrated camera-based recognition with Raspberry Pi hardware.
 
-### 06. Pedestrian Detection
+**Award:** ICT Convergence Project Competition Encouragement Award
 
-![Role](https://img.shields.io/badge/Role-Developer-111111?style=flat-square)
+`Python` `OpenCV` `MediaPipe` `Raspberry Pi`
 
-**May 2023 – Nov 2023**
+### 06. Arduino Wire Game
 
-A Raspberry Pi-based pedestrian detection system designed to control lighting according to pedestrian movement.
+**Developer**  
+2023
 
-- Implemented pedestrian detection and tracking.
-- Connected detection results to lighting control.
-- Integrated software with embedded hardware.
-- Exhibited the project at the university's Electronics Engineering Symposium in late 2023.
+An interactive wire-loop game using Arduino and electrical contact detection.
 
-`Raspberry Pi` `Computer Vision` `Embedded Systems`
-
-<br>
-
-### 07. Arduino Buzzer Wire Game
-
-![Role](https://img.shields.io/badge/Role-Developer-111111?style=flat-square)
-
-**2023**
-
-A simple interactive wire-loop game built using Arduino and a buzzer.
-
-- Implemented contact detection using a wire-loop circuit.
-- Connected the detection circuit to an audible buzzer.
-- Exhibited the project alongside the pedestrian detection system at the university's Electronics Engineering Symposium in late 2023.
+- Implemented contact detection and feedback through hardware and control logic.
+- Exhibited the project at the university's Electronics Engineering Symposium.
 
 `Arduino` `Circuit Design` `Embedded Systems`
 
-<br>
+---
 
-## Awards
+## Conference Presentations
 
-| Date | Award |
-| :--- | :--- |
-| Nov 2024 | Outstanding Project Award — Electronics Engineering Symposium |
-| Nov 2024 | Encouragement Award — Startup Club Competition |
-| Apr 2024 | Encouragement Award — ICT Convergence Project Competition |
+**ICFPE 2026 — International Conference Poster, Co-author**
 
-<br>
+*Machine Learning-Assisted Ultrasonic Analysis of Sonosensitizer-Loaded Responsive Hydrogels for Wearable Biochemical Sensing*
 
-## Project Timeline
+Contribution: ultrasonic signal analysis, feature engineering, machine learning model development, and experimental evaluation.
 
-| Year | Experience |
-| :---: | :--- |
-| **2026** | ABEL Undergraduate Research, AI Door, JIKIMI, SCENE:SEOUL |
-| **2024** | Autonomous Robot, KingoSpring Business Model Development, Engineering Competitions |
-| **2023** | Pedestrian Detection, Arduino Buzzer Wire Game, Electronics Engineering Symposium |
+## Honors & Awards
 
-<br>
+| Date | Award | Project |
+| :--- | :--- | :--- |
+| Nov 2024 | Outstanding Project Award — Electronics Engineering Symposium | CLEAR BOT |
+| Nov 2024 | Encouragement Award — Startup Club Competition | CLEAR BOT |
+| Apr 2024 | Encouragement Award — ICT Convergence Project Competition | SMART POLE |
 
-## GitHub Activity
+---
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kcwonhae&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true&cache_seconds=86400" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kcwonhae&layout=compact&theme=github_dark&hide_border=true&langs_count=6&cache_seconds=86400" alt="Most Used Languages"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=65&section=footer" width="100%" alt="Footer"/>
-
+<sub>Computer Vision · Machine Learning · Intelligent Systems</sub>
 </div>
