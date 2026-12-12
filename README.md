@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=180&text=CHAEWON%20KIM&fontSize=48&fontColor=FFFFFF&fontAlignY=39&desc=Artificial%20Intelligence%20%26%20Electronic%20Systems&descSize=15&descAlignY=68" width="100%" alt="Chaewon Kim"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=111111&height=180&section=header&text=CHAEWON%20KIM&fontSize=48&fontColor=FFFFFF" width="100%" alt="CHAEWON KIM"/>
 
 **Computer Vision · Machine Learning · Embedded AI**
 
